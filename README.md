@@ -97,29 +97,64 @@ Why it's interesting: most fitness apps assume constant connectivity and outsour
 [![Mini-OS-Kernel](https://img.shields.io/badge/%E2%96%B6_Mini--OS--Kernel-C-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Mini_os_kernel)
 [![Student-Grades-System](https://img.shields.io/badge/%E2%96%B6_Grades--System-Python-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Student-Grades-Management-System)
 [![Snakegame-SFML](https://img.shields.io/badge/%E2%96%B6_Snake--SFML-C++-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Snakegame-with-sfml)
+[![SafarByAriba](https://img.shields.io/badge/%E2%96%B6_SafarByAriba-Live_Site-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://safarbyariba.com/)
 
-> `SafarByAriba Website` — link not yet added below; drop the repo URL in and I'll wire up its badge and stats card.
+> **SafarByAriba** — a live client website with a companion [admin panel](https://admin.safarbyariba.com/) for managing content. No public repo linked yet, so it's shown here as a live deployment rather than a pinned stats card; send the repo URL if you'd like one added.
 
-<div align="center">
-  <a href="https://github.com/TheDeadShadow47/Quiz-for-learning-js-react-dom-npm">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheDeadShadow47&repo=Quiz-for-learning-js-react-dom-npm&hide_border=true&title_color=E0115F&icon_color=00fff7&text_color=c9d1d9&bg_color=0a0a0f" />
-  </a>
-  <a href="https://github.com/TheDeadShadow47/Cyberpunk-themed-portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheDeadShadow47&repo=Cyberpunk-themed-portfolio&hide_border=true&title_color=E0115F&icon_color=00fff7&text_color=c9d1d9&bg_color=0a0a0f" />
-  </a>
-  <a href="https://github.com/TheDeadShadow47/Universal-Lead-Dashboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheDeadShadow47&repo=Universal-Lead-Dashboard&hide_border=true&title_color=E0115F&icon_color=00fff7&text_color=c9d1d9&bg_color=0a0a0f" />
-  </a>
-  <a href="https://github.com/TheDeadShadow47/Mini_os_kernel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheDeadShadow47&repo=Mini_os_kernel&hide_border=true&title_color=E0115F&icon_color=00fff7&text_color=c9d1d9&bg_color=0a0a0f" />
-  </a>
-  <a href="https://github.com/TheDeadShadow47/Student-Grades-Management-System">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheDeadShadow47&repo=Student-Grades-Management-System&hide_border=true&title_color=E0115F&icon_color=00fff7&text_color=c9d1d9&bg_color=0a0a0f" />
-  </a>
-  <a href="https://github.com/TheDeadShadow47/Snakegame-with-sfml">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=TheDeadShadow47&repo=Snakegame-with-sfml&hide_border=true&title_color=E0115F&icon_color=00fff7&text_color=c9d1d9&bg_color=0a0a0f" />
-  </a>
-</div>
+<table>
+<tr>
+<td>
+
+**[React-Quiz](https://github.com/TheDeadShadow47/Quiz-for-learning-js-react-dom-npm)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Quiz-for-learning-js-react-dom-npm?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Quiz-for-learning-js-react-dom-npm?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+<td>
+
+**[Cyberpunk-Portfolio](https://github.com/TheDeadShadow47/Cyberpunk-themed-portfolio)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Cyberpunk-themed-portfolio?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Cyberpunk-themed-portfolio?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+<td>
+
+**[Lead-Dashboard](https://github.com/TheDeadShadow47/Universal-Lead-Dashboard)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Universal-Lead-Dashboard?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Universal-Lead-Dashboard?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+</tr>
+<tr>
+<td>
+
+**[Mini-OS-Kernel](https://github.com/TheDeadShadow47/Mini_os_kernel)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Mini_os_kernel?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Mini_os_kernel?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+<td>
+
+**[Grades-System](https://github.com/TheDeadShadow47/Student-Grades-Management-System)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Student-Grades-Management-System?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Student-Grades-Management-System?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+<td>
+
+**[Snake-SFML](https://github.com/TheDeadShadow47/Snakegame-with-sfml)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Snakegame-with-sfml?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Snakegame-with-sfml?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+</tr>
+</table>
 
 <img src="./assets/divider.svg" width="100%"/>
 
