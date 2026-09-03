@@ -8,9 +8,9 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white&style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000000&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white&style=for-the-badge)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge)
@@ -24,7 +24,7 @@
   <a href="https://github.com/TheDeadShadow47">
     <img alt="GitHub" src="https://img.shields.io/badge/GITHUB-0a0a0f?style=for-the-badge&logo=github&logoColor=white&labelColor=1a0a12&color=E0115F">
   </a>
-  <a href="https://aymenportfoliocyber.netlify.app/">
+  <a href="https://aymenos.netlify.app/">
     <img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-0a0a0f?style=for-the-badge&logo=firefox&logoColor=white&labelColor=1a0a12&color=00fff7">
   </a>
 </p>
@@ -39,7 +39,7 @@
 > IDENTITY   :: Aymen HAKKAOUI
 > LOCATION   :: Casablanca, Morocco
 > INSTITUTE  :: Faculté des Sciences Aïn Chock — B.Sc. Dev. Informatique (2024–2027)
-> FOCUS      :: Systems Programming · Full-Stack · React / React Native
+> FOCUS      :: React / React Native · Offline-First Mobile Apps · Systems Programming (C)
 > STATUS     :: [ BUILDING ]
 ```
 
@@ -47,14 +47,17 @@
 
 ## `// ACTIVE BUILDS`
 
-> **Mini OS Kernel** `[C]`
-> Expanding a lightweight kernel from scratch — memory management, process scheduling, low-level system design. Learning by building the thing that runs everything else.
+> **Honya** `[React Native · Expo]`
+> A plugin-based, offline-first novel reader for Android. LNReader-compatible extension engine, WAL-mode SQLite storage, background download queue, and a 5-language UI with Arabic RTL. Solo project, actively maintained through versioned releases (currently 1.4.0).
+
+> **AymenOS** `[Web]`
+> My portfolio, rebuilt as an interactive cyberpunk desktop instead of a scrolling page — boot sequence, a project registry, a working terminal, and a music player, all as separate "apps" inside one interface.
 
 > **Fishy Gains** `[React Native · Expo]`
-> Contributing to an offline-first workout tracker built for real training, not just logging. Focused on local database performance and UI polish.
+> Co-developed offline-first workout tracker for lifters. Working alongside a teammate on the local data layer, exercise/routine logic, and progress tracking so the app stays fast and fully usable with zero connectivity.
 
-> **React & Node.js** `[learning]`
-> Pushing deeper into full-stack territory — React and React Native on the front, Node on the back.
+> **Mini OS Kernel (MiniOS-64)** `[C · x86_64 Assembly]`
+> A bare-metal kernel built from scratch — custom bootloader, Real Mode → Long Mode transition, IDT/GDT setup, a bitmap physical memory manager, and hardware drivers (VGA, keyboard, RTC, CPU), all wired into an interactive shell.
 
 <img src="./assets/divider.svg" width="100%"/>
 
@@ -62,47 +65,94 @@
 
 <div align="center">
 
-### 🐟 Fishy Gains
+### 📖 Honya
 
-**Offline-first workout tracker · React Native (Expo)**
+**Plugin-based, offline-first novel reader · React Native (Expo)**
 
-*Collaborator & Contributor*
+*Sole Developer & Maintainer*
 
 </div>
 
-Fishy Gains is a production-quality mobile app for people who actually lift — built to work fully offline, sync nothing to the cloud, and stay fast no matter how much training history piles up. I joined as a collaborator and contributor, working on the parts of the app that make offline-first architecture actually feel reliable: local data modeling, progress tracking logic, and UI performance.
+Honya is a mobile novel reader that ships with **zero built-in sources**. Every extension comes from a plugin repository you add yourself, is downloaded on demand, and runs inside a sandboxed `new Function` runtime with shadowed globals (`process`, `window`, `document`, etc.) so plugin code can't reach outside its sandbox — it can only call a fixed set of shimmed helpers (`cheerio`, `htmlparser2`, `dayjs`, fetch/storage shims). The plugin format is compatible with the existing [LNReader](https://github.com/LNReader/lnreader) extension ecosystem, so community-maintained sources work in Honya without modification.
 
 **What it does:**
-- 🏋️ **800+ exercise database** — searchable, categorized, ready to build routines from
-- 💾 **SQLite local database** — every workout, set, and rep stored on-device via Expo SQLite
-- 📈 **Progressive overload tracking** — see your strength curve over time, not just a log of numbers
-- 🧮 **Estimated 1RM calculations** — know your one-rep max without guessing
-- 📅 **Custom workout routines** — build and reuse structured training plans
-- 📊 **Progress charts** — visual trends powered by `react-native-chart-kit` and `react-native-svg`
-- 📏 **Body measurement tracking** — log more than just lifts
-- 🔗 **Shareable workout cards** — turn a session into something you can post
-- 📴 **Offline-first architecture** — the app doesn't need a connection to be useful
+- 🧩 **Plugin repository system** — add any number of extension repositories by URL, install extensions on demand
+- 📶 **Offline-first architecture** — chapters download for offline reading, with a persistent, sequential background download queue that keeps working when the app isn't in the foreground
+- 📥 **Download Manager** — track, pause, and cancel queued chapter downloads, synced with in-app notifications
+- 💾 **WAL-mode SQLite storage** — `expo-sqlite` with a serialized I/O queue for novels, chapters, plugins, and per-chapter reading progress
+- 🔄 **Library updates** — manual and automatic update checks, grouped update feed, reading history
+- 📚 **Chapter management** — bulk select, filter/sort/display options, continuous-scroll reader
+- 🎨 **15 built-in themes** and a hand-rolled Material Design 3 token system
+- 🌍 **5 languages** (English, Français, العربية, Deutsch, Italiano) with full Arabic RTL support
+- 🆕 **In-app update checking** — checks for new releases and walks through the Android install flow
+- 🚀 Built on **Expo SDK 57 / React Native 0.86 / React 19**, with Zustand for state and Expo Router for file-based navigation
 
-**Stack:** React Native · Expo · Expo SQLite · React Navigation · react-native-chart-kit · react-native-svg
+Why it's interesting: most reading apps hardcode their sources. Honya inverts that — the app itself knows nothing about where content comes from, so the hard engineering problem is the sandbox (letting untrusted plugin code run safely on-device) and the offline data layer (keeping downloads, read state, and library sync correct without a backend). That's a meaningfully different problem than shipping a UI against a fixed API, and it's the same offline-first, local-data discipline that shows up across my other React Native work.
 
-Why it's interesting: most fitness apps assume constant connectivity and outsource the hard parts to a backend. Fishy Gains does the opposite — the local-first design means the data layer has to be correct and fast on its own, which is a genuinely different engineering problem than shipping a CRUD app against an API.
+<img src="./assets/divider.svg" width="100%"/>
+
+## `// AYMENOS`
+
+<div align="center">
+
+**Interactive, OS-inspired developer portfolio**
+
+[Live: aymenos.netlify.app](https://aymenos.netlify.app/)
+
+</div>
+
+AymenOS replaces the usual scrolling portfolio layout with a small desktop environment: a BIOS-style boot sequence on load, then a "desktop" with dedicated sections/apps — **About**, **Projects** (a registry currently mounting 9 project volumes), **Terminal**, **Music**, **Browser**, **Interests**, **Resume**, and **System** — plus a live session/status readout (location, network state, system time). It's deployed on Netlify as a single-page web app.
 
 <img src="./assets/divider.svg" width="100%"/>
 
 ## `// PROJECTS`
 
-[![React-Quiz](https://img.shields.io/badge/%E2%96%B6_React--Quiz-React·Vite-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Quiz-for-learning-js-react-dom-npm)
-[![Cyberpunk-Portfolio](https://img.shields.io/badge/%E2%96%B6_Cyberpunk--Portfolio-HTML·CSS·JS-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Cyberpunk-themed-portfolio)
-[![Universal-Lead-Dashboard](https://img.shields.io/badge/%E2%96%B6_Lead--Dashboard-JS·Supabase-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Universal-Lead-Dashboard)
+[![Honya](https://img.shields.io/badge/%E2%96%B6_Honya-React_Native·Expo-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Honya)
+[![AymenOS](https://img.shields.io/badge/%E2%96%B6_AymenOS-Live_Site-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://aymenos.netlify.app/)
+[![Fishy-Gains](https://img.shields.io/badge/%E2%96%B6_Fishy--Gains-React_Native·Expo-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/Fish-DeveloperAi/Fishy-Gains)
+[![SafarByAriba](https://img.shields.io/badge/%E2%96%B6_SafarByAriba-Live_Site-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://safarbyariba.com/)
 [![Mini-OS-Kernel](https://img.shields.io/badge/%E2%96%B6_Mini--OS--Kernel-C-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Mini_os_kernel)
+[![Universal-Lead-Dashboard](https://img.shields.io/badge/%E2%96%B6_Lead--Dashboard-JS·Supabase-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Universal-Lead-Dashboard)
+[![React-Quiz](https://img.shields.io/badge/%E2%96%B6_React--Quiz-React·Vite-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Quiz-for-learning-js-react-dom-npm)
+[![Snakegame-SFML](https://img.shields.io/badge/%E2%96%B6_Snake--SFML-C++-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Snakegame-with-sfml)
 [![Student-Grades-System](https://img.shields.io/badge/%E2%96%B6_Grades--System-Python-E0115F?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Student-Grades-Management-System)
-[![Snakegame-SFML](https://img.shields.io/badge/%E2%96%B6_Snake--SFML-C++-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://github.com/TheDeadShadow47/Snakegame-with-sfml)
-[![SafarByAriba](https://img.shields.io/badge/%E2%96%B6_SafarByAriba-Live_Site-00fff7?style=for-the-badge&labelColor=0a0a0f)](https://safarbyariba.com/)
-
-> **SafarByAriba** — a live client website with a companion [admin panel](https://admin.safarbyariba.com/) for managing content. No public repo linked yet, so it's shown here as a live deployment rather than a pinned stats card; send the repo URL if you'd like one added.
 
 <table>
 <tr>
+<td>
+
+**[Honya](https://github.com/TheDeadShadow47/Honya)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Honya?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Honya?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+<td>
+
+**[Fishy-Gains](https://github.com/Fish-DeveloperAi/Fishy-Gains)**
+<br>
+![stars](https://img.shields.io/github/stars/Fish-DeveloperAi/Fishy-Gains?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/Fish-DeveloperAi/Fishy-Gains?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+<td>
+
+**[Mini-OS-Kernel](https://github.com/TheDeadShadow47/Mini_os_kernel)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Mini_os_kernel?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Mini_os_kernel?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
+</tr>
+<tr>
+<td>
+
+**[Lead-Dashboard](https://github.com/TheDeadShadow47/Universal-Lead-Dashboard)**
+<br>
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Universal-Lead-Dashboard?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Universal-Lead-Dashboard?style=flat-square&color=00fff7&labelColor=0a0a0f)
+
+</td>
 <td>
 
 **[React-Quiz](https://github.com/TheDeadShadow47/Quiz-for-learning-js-react-dom-npm)**
@@ -113,30 +163,14 @@ Why it's interesting: most fitness apps assume constant connectivity and outsour
 </td>
 <td>
 
-**[Cyberpunk-Portfolio](https://github.com/TheDeadShadow47/Cyberpunk-themed-portfolio)**
+**[Snake-SFML](https://github.com/TheDeadShadow47/Snakegame-with-sfml)**
 <br>
-![stars](https://img.shields.io/github/stars/TheDeadShadow47/Cyberpunk-themed-portfolio?style=flat-square&color=E0115F&labelColor=0a0a0f)
-![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Cyberpunk-themed-portfolio?style=flat-square&color=00fff7&labelColor=0a0a0f)
-
-</td>
-<td>
-
-**[Lead-Dashboard](https://github.com/TheDeadShadow47/Universal-Lead-Dashboard)**
-<br>
-![stars](https://img.shields.io/github/stars/TheDeadShadow47/Universal-Lead-Dashboard?style=flat-square&color=E0115F&labelColor=0a0a0f)
-![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Universal-Lead-Dashboard?style=flat-square&color=00fff7&labelColor=0a0a0f)
+![stars](https://img.shields.io/github/stars/TheDeadShadow47/Snakegame-with-sfml?style=flat-square&color=E0115F&labelColor=0a0a0f)
+![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Snakegame-with-sfml?style=flat-square&color=00fff7&labelColor=0a0a0f)
 
 </td>
 </tr>
 <tr>
-<td>
-
-**[Mini-OS-Kernel](https://github.com/TheDeadShadow47/Mini_os_kernel)**
-<br>
-![stars](https://img.shields.io/github/stars/TheDeadShadow47/Mini_os_kernel?style=flat-square&color=E0115F&labelColor=0a0a0f)
-![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Mini_os_kernel?style=flat-square&color=00fff7&labelColor=0a0a0f)
-
-</td>
 <td>
 
 **[Grades-System](https://github.com/TheDeadShadow47/Student-Grades-Management-System)**
@@ -145,14 +179,8 @@ Why it's interesting: most fitness apps assume constant connectivity and outsour
 ![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Student-Grades-Management-System?style=flat-square&color=00fff7&labelColor=0a0a0f)
 
 </td>
-<td>
-
-**[Snake-SFML](https://github.com/TheDeadShadow47/Snakegame-with-sfml)**
-<br>
-![stars](https://img.shields.io/github/stars/TheDeadShadow47/Snakegame-with-sfml?style=flat-square&color=E0115F&labelColor=0a0a0f)
-![lang](https://img.shields.io/github/languages/top/TheDeadShadow47/Snakegame-with-sfml?style=flat-square&color=00fff7&labelColor=0a0a0f)
-
-</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -166,7 +194,6 @@ Why it's interesting: most fitness apps assume constant connectivity and outsour
 
 **Languages**
 - JavaScript
-- TypeScript
 - Python
 - C
 - C++
@@ -177,19 +204,20 @@ Why it's interesting: most fitness apps assume constant connectivity and outsour
 </td>
 <td valign="top" width="25%">
 
-**Frontend**
+**Frontend / Mobile**
 - React
 - React Native
-- Expo
+- Expo · Expo Router
 - Vanilla JavaScript
 
 </td>
 <td valign="top" width="25%">
 
 **Backend / Data**
-- SQLite
+- SQLite (expo-sqlite, WAL mode)
 - Supabase
 - Netlify Forms
+- Local-first / offline data architecture
 
 </td>
 <td valign="top" width="25%">
@@ -198,8 +226,9 @@ Why it's interesting: most fitness apps assume constant connectivity and outsour
 - Git & GitHub
 - VS Code
 - npm
-- Expo CLI
-- EAS Build
+- Expo CLI · EAS Build
+- Docker (kernel build env)
+- QEMU
 
 </td>
 </tr>
